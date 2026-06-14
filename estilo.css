@@ -1,0 +1,89 @@
+body {
+  margin: 0;
+  display: flex;
+  flex-direction: column; 
+  justify-content: center;
+  align-items: center;    
+  min-height: 100vh;        
+  background-color: #ffffff; 
+}
+h1 {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  margin: 0;
+}
+#container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /*4 columnas del mismo ancho*/
+  grid-template-rows: repeat(3, 150px);  /*3 filas*/
+  gap: 10px;
+  padding: 10px;
+  border: 1px solid #000000;
+  max-width: 800px;
+  width: 80%;
+  max-width: 900px;
+
+}
+.caja {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-family: sans-serif;
+  font-weight: bold;
+}
+.uno {
+  background-color: green;
+  grid-column: 1;
+  grid-row: 1 / span 3;
+  border: 1px solid black;
+}
+
+.dos {
+  background-color: green;
+  grid-column: 2 / span 2;
+  grid-row: 1;
+  border: 1px solid black;
+}
+
+.tres {
+  background-color: red;
+  grid-column: 4;
+  grid-row: 1;
+  border: 1px solid black;
+}
+
+.cuatro {
+  background-color: green;
+  grid-column: 4;
+  grid-row: 2 / span 2;
+  border: 1px solid black;
+}
+.cinco {
+  background-color: orange;
+  grid-column: 2;
+  grid-row: 2;
+  border: 1px solid black;
+}
+
+.seis {
+  background-color: orange;
+  grid-column: 3;
+  grid-row: 3;
+  border: 1px solid black;
+}
+
+.siete {
+  background-color: red;
+  grid-column: 3;
+  grid-row: 2;
+  border: 1px solid black;
+}
+
+.ocho {
+  background-color: red;
+  grid-column: 2;
+  grid-row: 3;
+  border: 1px solid black;
+}
